@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf6ee">
+  <meta name="description" content="A joyful invitation to celebrate the wedding of Bably and Nitesh.">
+  <title>Bably &amp; Nitesh — A Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="envelope-screen" id="envelopeScreen" aria-label="Open your wedding invitation">
+    <div class="petal-field" aria-hidden="true"></div>
+    <p class="eyebrow">A little note, sealed with love</p>
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-pocket"></div>
+        <div class="invitation-card"><span class="monogram">B <i>&amp;</i> N</span><small>are getting married</small></div>
+        <button class="wax-seal" id="openInvite" aria-label="Open the invitation"><span>✦</span></button>
+      </div>
+    </div>
+    <p class="envelope-hint">Tap the seal to open</p>
+  </div>
+
+  <main class="invitation" id="invitation">
+    <section class="story-section hero-section reveal" id="welcome">
+      <div class="corner-flower flower-one" aria-hidden="true">❋</div><div class="corner-flower flower-two" aria-hidden="true">✿</div>
+      <div class="auspicious-mark" aria-label="Auspicious beginnings"><span>ॐ</span></div>
+      <p class="eyebrow">With the blessings of our families</p>
+      <p class="intro-copy">We cordially invite you to witness the beginning of our forever and celebrate the wedding ceremony of</p>
+      <div class="couple-names"><span class="script-name" data-bind="couple.bride">Bably</span><span class="ampersand">&amp;</span><span class="script-name" data-bind="couple.groom">Nitesh</span></div>
+      <div class="parents-row"><p><span data-bind="families.brideParents">Bride's Family</span></p><p><span data-bind="families.groomParents">Groom's Family</span></p></div>
+      <div class="temple-art" aria-hidden="true"><svg viewBox="0 0 380 175" role="presentation">
+        <defs>
+          <linearGradient id="mandapGold" x1="0" x2="1"><stop stop-color="#a96745"/><stop offset=".48" stop-color="#dfbd82"/><stop offset="1" stop-color="#a96745"/></linearGradient>
+          <linearGradient id="marigoldGold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7d78a"/><stop offset="1" stop-color="#dba64d"/></linearGradient>
+          <radialGradient id="mandapGlow"><stop stop-color="#efc9a8" stop-opacity=".58"/><stop offset="1" stop-color="#f7e1d4" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="190" cy="164" rx="178" ry="24" fill="url(#mandapGlow)"/>
+        <path d="M82 151V75C82 33 116 12 190 12c74 0 108 21 108 63v76" fill="#fffaf2" fill-opacity=".62" stroke="url(#mandapGold)" stroke-width="2.5"/>
+        <path d="M96 151V79c0-35 32-54 94-54s94 19 94 54v72" fill="none" stroke="#c8a66f" stroke-width="1.4" stroke-dasharray="3 5"/>
+        <path d="M190 24c-22 20-56 28-96 43 31-5 58 1 96 28 38-27 65-33 96-28-40-15-74-23-96-43Z" fill="url(#marigoldGold)" fill-opacity=".42" stroke="#c69a59" stroke-width="1.2"/>
+        <circle cx="190" cy="28" r="7" fill="#b96d56" stroke="#e4c58e" stroke-width="2"/>
+        <path d="M190 35v24M183 41h14M190 48l-7 7m7-7 7 7" fill="none" stroke="#b96d56" stroke-width="1.4" stroke-linecap="round"/>
+        <g stroke="url(#mandapGold)" stroke-width="3" fill="none"><path d="M71 151V58c0-13 12-20 24-20h8v113"/><path d="M309 151V58c0-13-12-20-24-20h-8v113"/><path d="M67 151h246"/><path d="M72 151V68M308 151V68"/></g>
+        <g fill="#fff7e8" stroke="#bd945b" stroke-width="1"><path d="M62 59h50l-8 11H70Z"/><path d="M268 59h50l-8 11h-34Z"/><path d="M78 71h25v80H78Z"/><path d="M277 71h25v80h-25Z"/></g>
+        <g fill="#c48852"><path d="M72 151h37v7H72zM271 151h37v7h-37z"/><circle cx="90" cy="145" r="4"/><circle cx="289" cy="145" r="4"/></g>
+        <g fill="#dba96a" stroke="#9d6d45" stroke-width=".7">
+          <circle cx="95" cy="47" r="5"/><circle cx="285" cy="47" r="5"/><circle cx="105" cy="63" r="4"/><circle cx="275" cy="63" r="4"/><circle cx="116" cy="78" r="3.5"/><circle cx="264" cy="78" r="3.5"/>
+        </g>
+        <g fill="none" stroke="#b66c51" stroke-width="1.3" stroke-linecap="round"><path d="M67 51q17-7 32 6M281 57q17-13 32-6"/><path d="M84 37q8 12 1 24M296 37q-8 12-1 24"/></g>
+        <g fill="#d58a75" opacity=".9">
+          <circle cx="119" cy="62" r="3"/><circle cx="261" cy="62" r="3"/><circle cx="132" cy="79" r="3.5"/><circle cx="248" cy="79" r="3.5"/><circle cx="145" cy="91" r="3"/><circle cx="235" cy="91" r="3"/>
+        </g>
+        <g>
+          <ellipse cx="190" cy="159" rx="42" ry="7" fill="#d7af74" fill-opacity=".25"/>
+          <path d="M143 151c18-12 31-18 47-18s29 6 47 18Z" fill="#e7cfa3" stroke="#b98a55" stroke-width="1"/>
+          <path d="M151 151c14-9 25-12 39-12s25 3 39 12Z" fill="#fff8e9"/>
+          <circle cx="190" cy="139" r="6" fill="#d1a567"/>
+          <path d="M190 132c-7-9 1-15 0-19 7 5 11 14 0 19Z" fill="#ef9a55"/><path d="M190 132c-3-7 1-11 0-14 4 3 6 9 0 14Z" fill="#fff1ae"/>
+        </g>
+        <g fill="#75906d"><path d="M43 158q-22-21-31-5 12 14 31 5Zm-2 3q7-20 19-14-1 14-19 14Zm296-3q22-21 31-5-12 14-31 5Zm2 3q-7-20-19-14 1 14 19 14Z"/></g>
+        <g fill="#f2a1a1"><circle cx="51" cy="154" r="7"/><circle cx="329" cy="154" r="7"/><circle cx="38" cy="160" r="5"/><circle cx="342" cy="160" r="5"/><circle cx="62" cy="163" r="4"/><circle cx="318" cy="163" r="4"/></g>
+        <g fill="#edc36b"><circle cx="190" cy="153" r="3"/><circle cx="178" cy="153" r="2.5"/><circle cx="202" cy="153" r="2.5"/></g>
+      </svg></div>
+      <div class="gold-rule"><span>✦</span></div>
+      <p class="eyebrow save-label">Save the date</p>
+      <div class="scratch-card" id="scratchCard" aria-label="Scratch to reveal the wedding date">
+        <div class="scratch-under"><span class="eyebrow">The day we say yes</span><strong data-bind="events.wedding.displayDate">19th January 2027</strong></div>
+        <canvas id="scratchCanvas" aria-label="Scratch this card to reveal the date"></canvas>
+        <span class="scratch-instruction" id="scratchInstruction">Scratch to reveal</span>
+      </div>
+      <p class="eyebrow countdown-caption">Until the big day</p>
+      <div class="countdown" id="countdown" aria-live="polite">
+        <div><strong id="days">000</strong><span>Days</span></div><i>:</i><div><strong id="hours">00</strong><span>Hours</span></div><i>:</i><div><strong id="minutes">00</strong><span>Minutes</span></div><i>:</i><div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+      <div class="scroll-cue"><span></span><small>Scroll to celebrate</small></div>
+    </section>
+
+    <section class="story-section event-section ganesh-section reveal" id="mehendi">
+      <div class="motif ganesh-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50 12c-8 0-13 5-14 12-1 6 2 11 7 15-13 2-23 13-23 26 0 12 9 21 21 21h9V76h-8c-6 0-10-5-10-11 0-9 8-17 18-17h7v-8h-5c-5 0-9-4-9-9 0-5 3-9 8-9s9 4 9 9h8c0-11-8-19-18-19Z"/><path d="M58 31c2 6 7 9 13 9 5 0 9-2 13-6-1 9-7 15-14 15-5 0-9-3-12-7m-8 17v29m-13-7h27M31 42c-9 1-15 7-15 15 0 6 4 10 10 10m43-14c8 2 12 7 12 13 0 5-3 9-9 10M44 17q6-9 12 0m-9-11q4-6 8 0"/><path d="M43 32q7 5 14 0m-24 46q5 7 10 0m13 0q5 7 10 0"/><circle cx="47" cy="26" r="1.5" fill="#c85839" stroke="none"/><circle cx="55" cy="26" r="1.5" fill="#c85839" stroke="none"/></g><g fill="#c18b45" stroke="#9f6a32" stroke-width="1.5"><path d="M30 142q2-16 14-20 12 4 14 20l5 8H25zM242 142q2-16 14-20 12 4 14 20l5 8h-38z"/><path d="M30 131h28m184 0h28"/><path d="M32 137h24m184 0h24" fill="none" stroke="#f3d48f"/></g><g fill="#efb447"><path d="M39 121q-8-10-14 0 5 7 14 2 0 10 8 10 5-7-2-12 10 1 10-7-8-4-12 5-2-10-10-8-3 7 6 10Z"/><path d="M261 121q-8-10-14 0 5 7 14 2 0 10 8 10 5-7-2-12 10 1 10-7-8-4-12 5-2-10-10-8-3 7 6 10Z"/></g><g fill="#e5a436"><path d="M102 143q0-12 10-12t10 12l5 8H97z"/><path d="M173 143q0-12 10-12t10 12l5 8h-30z"/></g><g fill="#7e9b65"><path d="M16 154q-15-17-18-5 7 12 18 5m0 0q-1-18 9-16 4 9-9 16m259 0q15-17 18-5-7 12-18 5m0 0q1-18-9-16-4 9 9 16"/></g><g fill="#ee9d92"><circle cx="72" cy="93" r="5"/><circle cx="84" cy="66" r="4"/><circle cx="216" cy="65" r="4"/><circle cx="228" cy="94" r="5"/></g></svg></div>
+      <p class="event-note">An afternoon of prayers, henna, laughter and lovely beginnings.</p>
+      <button class="calendar-button" data-calendar="ganesh"><span aria-hidden="true">▣</span> Add to calendar</button>
+      <div class="scroll-cue"><span></span></div>
+    </section>
+
+    <section class="story-section event-section haldi-section reveal" id="haldi">
+      <div class="garland garland-left" aria-hidden="true">✿　❋　✿　❋　✿</div><div class="garland garland-right" aria-hidden="true">✿　❋　✿　❋　✿</div>
+      <p class="eyebrow">Join us for</p>
+      <h2 class="script-heading" data-event-title="haldi">Haldi</h2>
+      <p class="haldi-subtitle">An afternoon in marigold &amp; gold</p>
+      <div class="date-block" data-event-details="haldi"></div>
+      <div class="haldi-art" aria-hidden="true"><svg viewBox="0 0 300 170"><defs><linearGradient id="archGold" x1="0" x2="1"><stop stop-color="#c18a41"/><stop offset=".5" stop-color="#e2b960"/><stop offset="1" stop-color="#b47b39"/></linearGradient><radialGradient id="haldiGlow"><stop stop-color="#fff0c1" stop-opacity=".8"/><stop offset="1" stop-color="#fff0c1" stop-opacity="0"/></radialGradient></defs><ellipse cx="150" cy="148" rx="142" ry="20" fill="url(#haldiGlow)"/><path d="M64 150V80a86 86 0 0 1 172 0v70" fill="#fff8e9" fill-opacity=".55" stroke="url(#archGold)" stroke-width="4"/><path d="M78 150V82a72 72 0 0 1 144 0v68" fill="none" stroke="#d5a44e" stroke-opacity=".45" stroke-width="1.5"/><path d="M54 150h192" stroke="#b88744" stroke-width="3"/><g fill="#d78932"><path d="M150 31q-9-13-17-3 3 11 17 9-4-13 7-16 8 8-2 17 14-4 17 7-12 9-20-4 1 15-10 18-10-9 1-19-14 8-21-1 4-12 19-8-13-9-7-18 12-1 13 18Z"/><circle cx="150" cy="42" r="4" fill="#8e6335"/></g><g fill="#c18b45" stroke="#9f6a32" stroke-width="1.5"><path d="M30 142q2-16 14-20 12 4 14 20l5 8H25zM242 142q2-16 14-20 12 4 14 20l5 8h-38z"/><path d="M30 131h28m184 0h28"/><path d="M32 137h24m184 0h24" fill="none" stroke="#f3d48f"/></g><g fill="#efb447"><path d="M39 121q-8-10-14 0 5 7 14 2 0 10 8 10 5-7-2-12 10 1 10-7-8-4-12 5-2-10-10-8-3 7 6 10Z"/><path d="M261 121q-8-10-14 0 5 7 14 2 0 10 8 10 5-7-2-12 10 1 10-7-8-4-12 5-2-10-10-8-3 7 6 10Z"/></g><g fill="#e5a436"><path d="M102 143q0-12 10-12t10 12l5 8H97z"/><path d="M173 143q0-12 10-12t10 12l5 8h-30z"/></g><g fill="#7e9b65"><path d="M16 154q-15-17-18-5 7 12 18 5m0 0q-1-18 9-16 4 9-9 16m259 0q15-17 18-5-7 12-18 5m0 0q1-18-9-16-4 9 9 16"/></g><g fill="#ee9d92"><circle cx="72" cy="93" r="5"/><circle cx="84" cy="66" r="4"/><circle cx="216" cy="65" r="4"/><circle cx="228" cy="94" r="5"/></g></svg></div>
+      <p class="event-note">Come dressed in sunshine and ready for all the joyful mess.</p>
+      <button class="calendar-button" data-calendar="haldi"><span aria-hidden="true">▣</span> Add to calendar</button>
+      <div class="scroll-cue"><span></span></div>
+    </section>
+
+    <section class="story-section event-section sangeet-section reveal" id="sangeet">
+      <div class="disco disco-a" aria-hidden="true"></div><div class="disco disco-b" aria-hidden="true"></div><div class="glitter" aria-hidden="true"></div>
+      <p class="eyebrow">It all begins as the evening falls</p>
+      <h2 class="script-heading glow-heading" data-event-title="sangeet">Sangeet</h2>
+      <p class="sangeet-lede">Music in our hearts, stars overhead</p>
+      <div class="date-block dark-date" data-event-details="sangeet"></div>
+      <button class="calendar-button calendar-light" data-calendar="sangeet"><span aria-hidden="true">▣</span> Add to calendar</button>
+      <div class="dance-scene" aria-hidden="true"><span class="greenery greenery-left">❧</span><div class="dancers"><span>♬</span><b>♡</b></div><span class="greenery greenery-right">❧</span><div class="dance-floor"></div></div>
+      <p class="event-note">...until the wedding day dawns</p>
+      <div class="scroll-cue"><span></span></div>
+    </section>
+
+    <section class="story-section event-section wedding-section reveal" id="wedding">
+      <div class="radha-art" aria-hidden="true"><span>❀</span><span>ॐ</span><span>❀</span></div>
+      <p class="eyebrow">Two hearts, one sacred promise</p>
+      <h2 class="script-heading" data-event-title="wedding">Wedding Ceremony</h2>
+      <div class="date-block" data-event-details="wedding"></div>
+      <button class="calendar-button" data-calendar="wedding"><span aria-hidden="true">▣</span> Add to calendar</button>
+      <div class="gold-rule"><span>✦</span></div>
+      <p class="eyebrow">The day</p><h3 class="ritual-heading">Tap a ritual to know more</h3>
+      <div class="ritual-grid" id="ritualGrid"></div>
+      <p class="event-note">We cannot wait to celebrate every moment with you.</p>
+      <div class="scroll-cue"><span></span></div>
+    </section>
+
+    <section class="story-section vows-section reveal" id="saptapadi">
+      <div class="sunrise-wash"><p class="eyebrow">As the sacred fire is lit...</p></div>
+      <p class="eyebrow vows-kicker">A promise for every step</p>
+      <h2 class="script-heading">Saptapadi<br><span class="small-script">The Seven Vows</span></h2>
+      <div class="diya-circle" id="diyaCircle" aria-label="Seven vows; tap a diya to read each vow"><div class="central-diya" aria-hidden="true"><span>●</span><i></i></div></div>
+      <p class="eyebrow diya-hint">Scroll, or tap a diya</p>
+      <article class="vow-card" aria-live="polite"><span class="vow-number" id="vowNumber">The First Step</span><p id="vowText">To nourish and provide for each other, sharing every meal and every blessing.</p><div class="vow-controls"><button id="prevVow" aria-label="Previous vow">←</button><span id="vowDots"></span><button id="nextVow" aria-label="Next vow">→</button></div></article>
+      <div class="scroll-cue"><span></span></div>
+    </section>
+
+    <section class="story-section event-section blessings-section reveal" id="blessings">
+      <div class="diya-divider" aria-hidden="true"><span>✧</span></div>
+      <p class="eyebrow">With full hearts, we gather</p>
+      <h2 class="script-heading" data-event-title="blessings">Blessings Ceremony &amp; Dinner</h2>
+      <p class="event-note">Your blessings are the most beautiful gift we could receive.</p>
+      <div class="date-block maroon-date" data-event-details="blessings"></div>
+      <button class="calendar-button calendar-light" data-calendar="blessings"><span aria-hidden="true">▣</span> Add to calendar</button>
+      <div class="scroll-cue"><span></span></div>
+    </section>
+
+    <section class="story-section venue-section reveal" id="venue">
+      <p class="eyebrow">A place to gather, a day to remember</p>
+      <h2 class="script-heading">The Venue</h2>
+      <p class="venue-name" data-bind="venue.name">Kalash Resort</p>
+      <p class="venue-address" data-bind="venue.address">Aurangabad, Bihar</p>
+      <div class="map-arch"><iframe title="Map showing Kalash Resort in Aurangabad, Bihar" loading="lazy" src="https://maps.google.com/maps?q=Kalash%20Resort%2C%20Aurangabad%2C%20Bihar&output=embed"></iframe><div class="map-hint">Use two fingers to move the map</div></div>
+      <a class="calendar-button map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kalash+Resort%2C+Aurangabad%2C+Bihar" target="_blank" rel="noreferrer">↗ Get directions</a>
+      <div class="scroll-cue"><span></span></div>
+    </section>
+
+    <section class="story-section rsvp-section reveal" id="rsvp">
+      <div class="leaf-edge leaf-left" aria-hidden="true">♧　♧　♧</div><div class="leaf-edge leaf-right" aria-hidden="true">♧　♧　♧</div>
+      <p class="eyebrow">Your presence is our present</p>
+      <h2 class="script-heading">Come celebrate with us</h2>
+      <p class="rsvp-copy">Your presence would make our celebration complete, we would love to have you with us.</p>
+      <div class="closing-actions"><button class="calendar-button" id="saveAll"><span aria-hidden="true">▣</span> Save all dates</button><button class="calendar-button" id="shareInvite"><span aria-hidden="true">↗</span> Share the invitation</button></div>
+      <div class="closing-rule"><span>With love</span></div>
+      <p class="family-signoff" data-bind="families.signoff">The Mehta &amp; Kumar Families</p>
+      <p class="final-names"><span class="script-name" data-bind="couple.bride">Bably</span><i>&amp;</i><span class="script-name" data-bind="couple.groom">Nitesh</span></p>
+      <div class="closing-art" aria-hidden="true"><span>♨</span><span>✿</span><span>♧</span><span>❀</span><span>♨</span></div>
+      <footer>Made with love by <span data-bind="brand">The Wedding Edit</span></footer>
+    </section>
+  </main>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Turn wedding music on" aria-pressed="false"><span class="music-note">♫</span><span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  <div class="ritual-modal" id="ritualModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden><div class="modal-card"><button class="modal-close" id="closeModal" aria-label="Close">×</button><span class="eyebrow" id="modalTime"></span><h2 class="script-heading" id="modalTitle"></h2><p id="modalDescription"></p></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
