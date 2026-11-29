@@ -18,7 +18,7 @@ const CONFIG = {
   musicSrc: '',
   events: {
     ganesh: { title: 'Subh Tilak', date: '2027-01-15', day: 'FRIDAY', number: '15', month: 'JANUARY 2027', time: '6:00 PM onwards', start: '2027-01-15T18:00', durationHours: 3 },
-    haldi: { title: 'Haldi', date: '2027-01-16', day: 'SATURDAY', number: '16', month: 'JANUARY 2027', time: '10:00 AM onwards', start: '2027-01-16T10:00', durationHours: 3 },
+    haldi: { title: 'Haldi', date: '2027-01-17', day: 'SUNDAY', number: '17', month: 'JANUARY 2027', time: '10:00 AM onwards', start: '2027-01-17T10:00', durationHours: 3 },
     sangeet: { title: 'Mandwa', date: '2027-01-18', day: 'MONDAY', number: '18', month: 'JANUARY 2027', time: '6:00 PM onwards', start: '2027-01-18T18:00', durationHours: 4 },
     wedding: { title: 'Barat Prasthan & Shubh Vivaah', date: '2027-01-19', displayDate: '19th January 2027', day: 'TUESDAY', number: '19', month: 'JANUARY 2027', time: '4:00 PM onwards', start: '2027-01-19T16:00', durationHours: 6 },
     blessings: { title: 'Blessings & Dinner', date: '2027-01-19', day: 'TUESDAY', number: '19', month: 'JANUARY 2027', time: '8:00 PM onwards', start: '2027-01-19T20:00', durationHours: 3 }
