@@ -2,7 +2,7 @@
 const CONFIG = {
   couple: { bride: 'Bably', groom: 'Nitesh' },
   families: {
-    brideParents: 'BRIDE\nD/o Shri Vinod Mehta & Mrs Uma Devi\nBrothers: Pawan Kumar Mehta & Prakash Kumar Mehta\nDidi-Jija: Lovely Verma & Shashikant Mehta',
+    brideParents: 'BRIDE\nD/o Shri Vinod Mehta & Mrs Uma Devi\nBhaiya-Bhabhi: Pawan Kumar Mehta & Hemanti Kumari\nBrother: Prakash Kumar Mehta\nDidi-Jija: Lovely Verma & Shashikant Mehta',
     groomParents: 'GROOM\nS/o Narad Prasad & Sushma Devi\nDidi-Jija: Pooja Kumari & Omprakash Mehta\nDeepa Kumari & Pawan Kumar Mehta',
     brideAddress: 'Shahpur Akhada, Aurangabad, Bihar',
     groomAddress: 'Sudna Mauryanagar, Daltonganj, Palamu, Jharkhand',
