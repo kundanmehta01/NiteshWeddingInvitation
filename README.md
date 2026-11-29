@@ -1,6 +1,6 @@
-# Bably & Nitesh — Wedding Invitation
+# Nitesh & Bably — Wedding Invitation
 
-A mobile-first, client-side wedding invitation for Bably Verma and Nitesh Kumar. No build step or backend is required.
+A mobile-first, client-side wedding invitation for Nitesh Kumar and Bably Verma. No build step or backend is required.
 
 ## Run locally
 

@@ -74,7 +74,7 @@ function bindText() {
   if (date) date.textContent = CONFIG.events.wedding.displayDate;
   const footerBrand = $('[data-bind="brand"]');
   if (footerBrand) footerBrand.textContent = CONFIG.brand;
-  document.title = `${CONFIG.couple.bride} & ${CONFIG.couple.groom} — A Wedding Invitation`;
+  document.title = `${CONFIG.couple.groom} & ${CONFIG.couple.bride} — A Wedding Invitation`;
   const map = $('.map-arch iframe');
   const mapQuery = encodeURIComponent(`${CONFIG.venue.name}, ${CONFIG.venue.address}`);
   map.src = `https://maps.google.com/maps?q=${mapQuery}&output=embed`;
@@ -243,18 +243,18 @@ function buildEvent(event) {
   const start = new Date(event.start);
   const end = new Date(start.getTime() + event.durationHours * 3600000);
   const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
-  const description = `${CONFIG.couple.bride} & ${CONFIG.couple.groom}\n${event.title}\n${CONFIG.venue.name}, ${CONFIG.venue.address}`;
+  const description = `${CONFIG.couple.groom} & ${CONFIG.couple.bride}\n${event.title}\n${CONFIG.venue.name}, ${CONFIG.venue.address}`;
   return [
     'BEGIN:VEVENT', `UID:${event.key}-${event.date}@wedding-invitation.local`, `DTSTAMP:${stamp}`,
     `DTSTART:${toIcsDate(event.start)}`, `DTEND:${toIcsDate(`${end.getFullYear()}-${String(end.getMonth() + 1).padStart(2, '0')}-${String(end.getDate()).padStart(2, '0')}T${String(end.getHours()).padStart(2, '0')}:${String(end.getMinutes()).padStart(2, '0')}`)}`,
-    `SUMMARY:${escapeIcs(`${CONFIG.couple.bride} & ${CONFIG.couple.groom}: ${event.title}`)}`,
+    `SUMMARY:${escapeIcs(`${CONFIG.couple.groom} & ${CONFIG.couple.bride}: ${event.title}`)}`,
     `LOCATION:${escapeIcs(`${CONFIG.venue.name}, ${CONFIG.venue.address}`)}`, `DESCRIPTION:${escapeIcs(description)}`,
     'END:VEVENT'
   ].join('\r\n');
 }
 function downloadCalendar(keys, filename) {
   const events = keys.map((key) => ({ ...CONFIG.events[key], key }));
-  const content = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Wedding Invitation//Bably and Nitesh//EN', 'CALSCALE:GREGORIAN', ...events.map(buildEvent), 'END:VCALENDAR'].join('\r\n');
+  const content = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Wedding Invitation//Nitesh and Bably//EN', 'CALSCALE:GREGORIAN', ...events.map(buildEvent), 'END:VCALENDAR'].join('\r\n');
   const blob = new Blob([content], { type: 'text/calendar;charset=utf-8' });
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
@@ -273,7 +273,7 @@ function setupCalendars() {
       downloadCalendar([key], `${key}-invitation.ics`);
     });
   });
-  $('#saveAll').addEventListener('click', () => downloadCalendar(Object.keys(CONFIG.events), 'bably-and-nitesh-wedding.ics'));
+  $('#saveAll').addEventListener('click', () => downloadCalendar(Object.keys(CONFIG.events), 'nitesh-and-bably-wedding.ics'));
 }
 
 function setupRituals() {
@@ -395,7 +395,7 @@ function setupDarkMusicButton() {
 }
 
 async function shareInvitation() {
-  const shareData = { title: document.title, text: `Join ${CONFIG.couple.bride} & ${CONFIG.couple.groom} to celebrate their wedding!`, url: window.location.href };
+  const shareData = { title: document.title, text: `Join ${CONFIG.couple.groom} & ${CONFIG.couple.bride} to celebrate their wedding!`, url: window.location.href };
   if (navigator.share) {
     try { await navigator.share(shareData); } catch (error) { if (error.name !== 'AbortError') showToast('Sharing was unavailable'); }
     return;
