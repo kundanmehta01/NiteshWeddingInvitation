@@ -283,7 +283,7 @@ function setupRituals() {
     const button = document.createElement('button');
     button.className = 'ritual-card';
     button.type = 'button';
-    button.innerHTML = `<span class="ritual-icon" aria-hidden="true">${ritual.icon}</span><strong>${ritual.name}</strong><small>${ritual.time}</small>`;
+    button.innerHTML = `<span class="ritual-icon" aria-hidden="true">${ritual.icon}</span><strong>${ritual.name}</strong>`;
     button.addEventListener('click', () => {
       $('#modalTime').textContent = ritual.time;
       $('#modalTitle').textContent = ritual.name;
